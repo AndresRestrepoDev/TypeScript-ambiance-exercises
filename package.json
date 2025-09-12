@@ -1,0 +1,25 @@
+{
+  "name": "typescript-ambiance-exercises",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AndresRestrepoDev/TypeScript-ambiance-exercises.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AndresRestrepoDev/TypeScript-ambiance-exercises/issues"
+  },
+  "homepage": "https://github.com/AndresRestrepoDev/TypeScript-ambiance-exercises#readme",
+  "dependencies": {
+    "@types/node": "^24.3.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}

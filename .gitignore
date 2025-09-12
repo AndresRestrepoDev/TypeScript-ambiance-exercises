@@ -1,0 +1,16 @@
+# Directorio de dependencias de Node
+node_modules/
+
+# Directorio de salida de la compilación de TypeScript
+dist/
+
+# Archivos de salida de la compilación de TypeScript
+*.js
+*.js.map
+*.d.ts
+*.d.ts.map
+
+# Archivos de sistema operativo y editores
+.DS_Store
+.env
+npm-debug.log*
