@@ -99,7 +99,7 @@ npx ts-node src/ejemplo.ts
 npx tsc src/ejemplo.ts
 node src/ejemplo.js
 
-# ✍️ Este README se irá actualizando conforme se agreguen más ejercicios y ejemplos.
+### ✍️ Este README se irá actualizando conforme se agreguen más ejercicios y ejemplos.
 
 
 
