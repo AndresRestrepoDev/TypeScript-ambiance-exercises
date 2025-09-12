@@ -13,6 +13,7 @@ Para empezar, inicialicé el proyecto con los siguientes pasos:
 El -y responde "yes" automáticamente a todas las preguntas, creando un package.json con configuraciones por defecto.
 
 2. **Instalar `TypeScript y dependencias` necesarias:**
+
     ```npm install typescript ts-node @types/node --save-dev
 
 typescript: El compilador de TypeScript (tsc).
